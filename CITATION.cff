@@ -1,0 +1,19 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "HEMS-DRL: Continuous Action Deep Reinforcement Learning for Residential Home Energy Management Systems"
+authors:
+  - family-names: Paykan
+    given-names: Kamal
+version: 1.0.0
+date-released: "2026-12-27"
+repository-code: "https://github.com/Paykan1357/HEMS-DRL"
+preferred-citation:
+  type: article
+  title: "Continuous action deep reinforcement learning for residential home energy management systems"
+  authors:
+    - family-names: Paykan
+      given-names: Kamal
+  journal: "Applied Soft Computing"
+  year: 2026
+  publisher: "Elsevier"
