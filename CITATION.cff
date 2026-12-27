@@ -1,4 +1,3 @@
-
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated paper."
 title: "HEMS-DRL: Continuous Action Deep Reinforcement Learning for Residential Home Energy Management Systems"
