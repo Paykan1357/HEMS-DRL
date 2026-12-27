@@ -17,5 +17,22 @@ This framework formulates the HEMS problem as a continuous-state, continuous-act
 - HVAC thermal comfort control
 
 The multi-objective reward function minimizes electricity cost while balancing thermal comfort, battery degradation, unmet demand, and PV self-consumption.
+## 📄 Citation
+
+If you use this code or find it useful in your research, please cite our paper:
+
+**Plain text:**
+> K. Paykan, "Continuous action deep reinforcement learning for residential home energy management systems," *Applied Soft Computing*, 2026.
+
+**BibTeX:**
+```bibtex
+@article{paykan2026continuous,
+  title={Continuous action deep reinforcement learning for residential home energy management systems},
+  author={Paykan, Kamal},
+  journal={Applied Soft Computing},
+  year={2026},
+  publisher={Elsevier}
+}
+DOI:10.1016/j.asoc.2026.117071
 
 ## 📁 Repository Structure
